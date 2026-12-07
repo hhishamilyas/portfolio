@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import hero from './home-hero.module.css';
+import who from './whoami.module.css';
 import EnquiryDraft from './connect/EnquiryDraft';
 import landing from './_components/landing.module.css';
 import { useEffect, useState } from 'react';
@@ -47,7 +48,39 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="intro wrap" id="about"><div className="section-index"><span className="index-dot"/> 01 / WHO I AM</div><div className="intro-body"><h2>I connect the <span className="soft">big picture</span> with the <span className="underline-accent">small details.</span></h2><div className="intro-bottom"><p>My work began with hands-on creative execution and grew into marketing strategy and leadership. Today I connect positioning and campaign direction with the practical work of launching, measuring and improving them. My portfolio spans healthcare, fitness and brand development.</p><Link href="/about" className="text-link">MORE ABOUT MY APPROACH <ArrowUpRight size={19} aria-hidden="true" /></Link></div></div></section>
+        <section className={`intro wrap ${who.section}`} id="about" aria-labelledby="who-heading">
+          <div className={who.topline}>
+            <span className="section-index"><span className="index-dot" /> 01 / WHO I AM</span>
+            <span className={who.rule} aria-hidden="true" />
+            <span className={who.topnote}>THE PERSON BEHIND THE WORK</span>
+          </div>
+          <div className={who.main}>
+            <div className={who.copy}>
+              <p className={who.kicker}><span aria-hidden="true">✳</span> NOT JUST IDEAS. EXECUTION.</p>
+              <h2 id="who-heading">I connect the <span className="soft">big picture</span> with the <span className="underline-accent">small details.</span></h2>
+              <div className={who.description}>
+                <p>My work began with hands-on creative execution and grew into marketing strategy and leadership. Today I connect positioning and campaign direction with the practical work of launching, measuring and improving them. My portfolio spans healthcare, fitness and brand development.</p>
+                <Link href="/about" className={who.link}>MORE ABOUT MY APPROACH <ArrowUpRight size={19} aria-hidden="true" /></Link>
+              </div>
+            </div>
+            <div className={who.canvas} aria-label="Abstract visual representing strategy, creativity and execution" role="img">
+              <div className={who.grid} aria-hidden="true" />
+              <div className={who.canvasTop} aria-hidden="true"><span>H / THINKING IN SYSTEMS</span><span>01 — 03</span></div>
+              <div className={who.orbit} aria-hidden="true">
+                <div className={who.orbitInner} />
+                <div className={who.orb} />
+              </div>
+              <span className={who.spark} aria-hidden="true">✳</span>
+              <div className={who.canvasWords} aria-hidden="true"><span>THINK.</span><span>BUILD.</span><span>MEASURE.</span></div>
+              <div className={who.canvasBottom} aria-hidden="true"><span>CREATIVE INSTINCT</span><span>×</span><span>COMMERCIAL THINKING</span></div>
+            </div>
+          </div>
+          <div className={who.disciplines} aria-label="Core areas of work">
+            <span><em>01</em> BRAND STRATEGY</span>
+            <span><em>02</em> CREATIVE DIRECTION</span>
+            <span><em>03</em> PERFORMANCE &amp; GROWTH</span>
+          </div>
+        </section>
 
         <section className="work-section wrap" id="work">
           <div className="section-heading">
